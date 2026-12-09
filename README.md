@@ -56,7 +56,7 @@
   </a>
 </p>
 
-<img width="220" align="right" alt="Gif-Night" src="https://github.com/user-attachments/assets/953272cd-2471-4f1b-871a-e860a18e6945" />
+<img width="400" align="right" alt="Gif-Night" src="https://github.com/user-attachments/assets/953272cd-2471-4f1b-871a-e860a18e6945" />
 
 
 
