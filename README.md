@@ -1,3 +1,5 @@
+<a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
+
 <img width="100%" alt="Yofranth Niño Banner" src="https://github.com/user-attachments/assets/cab93014-d889-4aeb-8f1d-54f0d2f9dc38" />
 
 <h2 align="left">👋 &nbsp;Hi there! I'm Yofranth Alberto Niño Guerrero</h2>
@@ -12,16 +14,20 @@
 🤝 &nbsp;Open to collaborating on open-source projects, exchanging ideas about technology, or contributing to impactful initiatives.\
 ✉️ &nbsp;Want to connect or chat? Feel free to email me at **Yofranth@gmail.com** and I will get back to you as soon as possible.
 
-<img align="right" width="375" alt="gif-coding" src="https://github.com/user-attachments/assets/823ac9d8-5e73-487d-9e03-a0f8b294430e" />
 
 
 
-### 🛠 &nbsp;Tech Stack
+## 🛠️ My Skills
+
+<p align="left"> 
+
+### 🛠 &nbsp;Tech Stack  <img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width = 32px> </h2>
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)&nbsp;
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)&nbsp;
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)&nbsp;
 
+<img align="right" width="375" alt="gif-coding" src="https://github.com/user-attachments/assets/823ac9d8-5e73-487d-9e03-a0f8b294430e" />
 <!-- ### 🗃 &nbsp;Databases -->
 
 ### 🧰 &nbsp;Version Control & Tools 
@@ -49,7 +55,7 @@
   <img height="180em" src="https://streak-stats.demolab.com/?user=yofranth&theme=dark&hide_border=true"/>
 </p>
 
-
+<a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
 ### 🎖 &nbsp;My Badges 
 
 <p align="center">
@@ -64,25 +70,35 @@
 
 ### 📜 &nbsp;My Articles
 
-[![Medium](https://img.shields.io/badge/Medium%20-%231572B6.svg?&style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@yofranth)
+<a href="https://medium.com/@yofranth" target="blank">
+  <img src="https://img.shields.io/badge/Medium%20-%231572B6.svg?&style=for-the-badge&logo=medium&logoColor=white" alt="Medium" height="38" />
+</a>
 
-### 🤝🏻 &nbsp;Connect with Me
+
+
+###  &nbsp;Connect with Me  <img src='https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif' width="100px"> </h2>
 
 <p align="left">
-  <a href="https://www.instagram.com/yofranth">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  <a href="https://instagram.com/yofranth" target="blank">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="yofranth" height="38" width="48" />
   </a>
-  <a href="https://t.me/Yofranth">
-    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://t.me/Yofranth" target="blank">
+    <img align="center" src="https://cdn.simpleicons.org/telegram/26A5E4" alt="Yofranth" height="38" width="48" />
   </a>
-  <a href="https://www.youtube.com/@Yang.T3-dev">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.youtube.com/@Yang.T3-dev" target="blank">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="@Yang.T3-dev" height="38" width="48" />
   </a>
-  <a href="mailto:yofranth@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:yofranth@gmail.com" target="blank">
+    <img align="center" src="https://cdn.simpleicons.org/gmail/EA4335" alt="yofranth@gmail.com" height="38" width="48" />
   </a>
 </p>
 
+
+![footer](https://github.com/Aurorp1g/Aurorp1g/raw/main/footer.webp)
+![footer_wave](https://github.com/Aurorp1g/Aurorp1g/raw/main/footer_wave.svg)
 
 <!-- ### 💰 &nbsp;Support My Work
 [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com) -->
