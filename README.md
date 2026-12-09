@@ -12,7 +12,7 @@
 🤝 &nbsp;Open to collaborating on open-source projects, exchanging ideas about technology, or contributing to impactful initiatives.\
 ✉️ &nbsp;Want to connect or chat? Feel free to email me at **Yofranth@gmail.com** and I will get back to you as soon as possible.
 
-<img alt="Night Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" width="250" align="right"/>
+
 
 ### 🛠 &nbsp;Tech Stack
 
