@@ -12,6 +12,8 @@
 🤝 &nbsp;Open to collaborating on open-source projects, exchanging ideas about technology, or contributing to impactful initiatives.\
 ✉️ &nbsp;Want to connect or chat? Feel free to email me at **Yofranth@gmail.com** and I will get back to you as soon as possible.
 
+<img align="right" width="375" alt="gif-coding" src="https://github.com/user-attachments/assets/823ac9d8-5e73-487d-9e03-a0f8b294430e" />
+
 
 
 ### 🛠 &nbsp;Tech Stack
