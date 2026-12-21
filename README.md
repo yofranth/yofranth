@@ -1,6 +1,6 @@
-<img src="https://githubusercontent.com" width="100%" />
+<img src="https://https://githubusercontent.com" width="100%" />
 
-<img width="100%" alt="Yofranth Niño Banner" src="https://githubusercontent.com" />
+<img width="100%" alt="Yofranth Niño Banner" src="./presentación.jpg" />
 
 <h2 align="left">👋 &nbsp;Hi there! I'm Yofranth Alberto Niño Guerrero</h2>
 
@@ -18,77 +18,77 @@
 
 ## 🛠️ My Skills
 
-### 🛠 &nbsp;Tech Stack <img src="https://giphy.com" width="32px" />
+### 🛠 &nbsp;Tech Stack <img src="https://https://giphy.com" width="32px" />
 
-<img align="right" width="375" alt="gif-coding" src="https://githubusercontent.com" />
+<img align="right" width="375" alt="gif-coding" src="./gif-coding.gif" />
 
-![Python](https://shields.io)&nbsp;
-![JavaScript](https://shields.io)&nbsp;
-![Java](https://shields.io)&nbsp;
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)&nbsp;
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)&nbsp;
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)&nbsp;
 
 ### 🧰 &nbsp;Version Control & Tools
 
-![Git](https://shields.io)&nbsp;
-![GitHub](https://shields.io)&nbsp;
-![Visual Studio Code](https://shields.io)&nbsp;
-![Eclipse](https://shields.io)&nbsp;
-![Notion](https://shields.io)&nbsp;
-<img height="40" alt="Apache NetBeans" src="https://githubusercontent.com" />&nbsp;
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)&nbsp;
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)&nbsp;
+![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)&nbsp;
+![Eclipse](https://img.shields.io/badge/Eclipse-FE7A16.svg?style=for-the-badge&logo=Eclipse&logoColor=white)&nbsp;
+![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)&nbsp;
+<img height="40" alt="Apache NetBeans" src="./Logo%20Apache%20Netbeans.png" />&nbsp;
 
 ### ⚙️ &nbsp;GitHub Analytics
 
 <p align="center">
-  <a href="https://github.com">
-    <img height="180em" src="https://vercel.app" />
+  <a href="https://https://github.com">
+    <img height="180em" src="https://github-stats-extended.vercel.app/api?username=yofranth&show_icons=true&theme=algolia&include_all_commits=true&count_private=true" />
   </a>
-  <a href="https://github.com">
-    <img height="180em" src="https://vercel.app" />
+  <a href="https://https://github.com">
+    <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=yofranth&layout=compact&langs_count=8&theme=algolia" />
   </a>
 </p>
 
 <p align="center">
-  <img height="180em" src="https://demolab.com" />
+  <img height="180em" src="https://https://demolab.com" />
 </p>
 
-<img src="https://githubusercontent.com" width="100%" />
+<img src="https://https://githubusercontent.com" width="100%" />
 
 ### 🎖 &nbsp;My Badges
 
 <p align="center">
-  <a href="https://holopin.io">
-    <img src="https://holopin.me" alt="@yofranth's Holopin badges" />
+  <a href="https://holopin.io/@yofranth">
+    <img src="https://holopin.me/yofranth" alt="@yofranth's Holopin badges" />
   </a>
 </p>
 
-<img width="400" align="right" alt="Gif-Night" src="https://githubusercontent.com" />
+<img width="400" align="right" alt="Gif-Night" src="./Gif-Night.gif" />
 
 ### 📜 &nbsp;My Articles
 
-<a href="https://medium.com" target="_blank">
-  <img src="https://shields.io" alt="Medium" height="38" />
+<a href="https://https://medium.com" target="_blank">
+  <img src="https://img.shields.io/badge/Medium%20-%231572B6.svg?&style=for-the-badge&logo=medium&logoColor=white" alt="Medium" height="38" />
 </a>
 
-### 🤝 &nbsp;Connect with Me <img src="https://githubusercontent.com" width="60px" />
+### 🤝 &nbsp;Connect with Me <img src="https://https://githubusercontent.com" width="60px" />
 
 <p align="left">
   <a href="https://instagram.com/yofranth" target="_blank">
-    <img align="center" src="https://githubusercontent.com" alt="yofranth" height="38" width="48" />
+    <img align="center" src="https://https://githubusercontent.com" alt="yofranth" height="38" width="48" />
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://t.me/Yofranth" target="_blank">
-    <img align="center" src="https://simpleicons.org" alt="Yofranth" height="38" width="48" />
+    <img align="center" src="https://cdn.simpleicons.org/telegram/26A5E4" alt="Yofranth" height="38" width="48" />
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://youtube.com" target="_blank">
-    <img align="center" src="https://githubusercontent.com" alt="@Yang.T3-dev" height="38" width="48" />
+  <a href="https://https://youtube.com" target="_blank">
+    <img align="center" src="https://https://githubusercontent.com" alt="@Yang.T3-dev" height="38" width="48" />
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="mailto:yofranth@gmail.com" target="_blank">
-    <img align="center" src="https://simpleicons.org" alt="yofranth@gmail.com" height="38" width="48" />
+    <img align="center" src="https://cdn.simpleicons.org/gmail/EA4335" alt="yofranth@gmail.com" height="38" width="48" />
   </a>
 </p>
 
-![footer](https://github.com)
-![footer_wave](https://github.com)
+![footer](https://https://github.com)
+![footer_wave](https://https://github.com)
 
 
