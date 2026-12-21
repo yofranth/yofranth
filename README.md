@@ -1,6 +1,7 @@
 <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
 
-<img width="100%" alt="Yofranth Niño Banner" src="./presentación.jpg" />
+<img width="100%" alt="Yofranth Niño Banner" src="./presentaci%C3%B3n.jpg" />
+
 
 <h2 align="left">👋 &nbsp;Hi there! I'm Yofranth Alberto Niño Guerrero</h2>
 
