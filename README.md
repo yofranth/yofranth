@@ -38,7 +38,8 @@
 ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)&nbsp;
 ![Eclipse](https://img.shields.io/badge/Eclipse-FE7A16.svg?style=for-the-badge&logo=Eclipse&logoColor=white)&nbsp;
 ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)&nbsp;
-<img height="40" alt="Apache NetBeans" src="<img height="40" alt="Apache NetBeans" src="./Logo%20Apache%20Netbeans.png" />&nbsp;
+<img height="40" alt="Apache NetBeans" src="./Logo%20Apache%20Netbeans.png" />&nbsp;
+
 
 ### ⚙️ &nbsp;GitHub Analytics
 
